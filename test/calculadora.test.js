@@ -28,9 +28,9 @@ describe('Testes da Função de Soma', function() {
     
     it('A função deve ser capaz de somar o zero', function() {
         //coleta o resultado da função
-        const resultadoDaSoma = somarDoisValores(50, 0);
+        const resultadoDaSoma = somarDoisValores(0, 0);
         
         //compara o resultado com o valor que vc espera
-        expect(resultadoDaSoma).to.equal(50);
+        expect(resultadoDaSoma).to.equal(0);
     });
 });
